@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 L 0 60" fill="none" stroke="rgba(255,255,255,0.035)" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="glowSoft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <radialGradient id="spark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF7C4"/>
+      <stop offset="40%" stop-color="#FFD400"/>
+      <stop offset="100%" stop-color="rgba(255,212,0,0)"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d222a"/>
+      <stop offset="100%" stop-color="#101318"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1200" fill="#060709"/>
+  <rect width="800" height="1200" fill="url(#grid)"/>
+
+  <!-- plate edge at bottom -->
+  <rect x="0" y="760" width="800" height="440" fill="url(#metal)" stroke="#2a3038" stroke-width="2"/>
+  <rect x="0" y="760" width="800" height="10" fill="rgba(255,255,255,0.06)"/>
+  <line x1="0" y1="760" x2="800" y2="760" stroke="rgba(255,212,0,0.5)" stroke-width="2"/>
+
+  <!-- cutting beam -->
+  <line x1="400" y1="0" x2="400" y2="760" stroke="#FFD400" stroke-width="8" filter="url(#glowSoft)" opacity="0.45"/>
+  <line x1="400" y1="0" x2="400" y2="760" stroke="#FFD400" stroke-width="4" filter="url(#glow)"/>
+  <line x1="400" y1="0" x2="400" y2="760" stroke="#FFF7C4" stroke-width="2"/>
+
+  <!-- spark trail -->
+  <g>
+    <circle cx="400" cy="760" r="34" fill="url(#spark)"/>
+    <circle cx="380" cy="790" r="11" fill="url(#spark)"/>
+    <circle cx="420" cy="786" r="9" fill="url(#spark)"/>
+    <circle cx="366" cy="812" r="7" fill="url(#spark)" opacity="0.9"/>
+    <circle cx="436" cy="816" r="6" fill="url(#spark)" opacity="0.9"/>
+    <circle cx="352" cy="840" r="4" fill="url(#spark)" opacity="0.8"/>
+    <circle cx="448" cy="848" r="4" fill="url(#spark)" opacity="0.8"/>
+    <circle cx="390" cy="846" r="4" fill="url(#spark)" opacity="0.8"/>
+    <circle cx="344" cy="872" r="3" fill="url(#spark)" opacity="0.65"/>
+    <circle cx="456" cy="880" r="3" fill="url(#spark)" opacity="0.65"/>
+    <circle cx="372" cy="884" r="3" fill="url(#spark)" opacity="0.65"/>
+    <circle cx="332" cy="906" r="2" fill="url(#spark)" opacity="0.5"/>
+    <circle cx="468" cy="912" r="2" fill="url(#spark)" opacity="0.5"/>
+    <circle cx="356" cy="920" r="2" fill="url(#spark)" opacity="0.5"/>
+    <circle cx="486" cy="936" r="2" fill="url(#spark)" opacity="0.4"/>
+    <circle cx="316" cy="940" r="2" fill="url(#spark)" opacity="0.4"/>
+  </g>
+
+  <!-- cut kerat line in the plate -->
+  <path d="M400 760 L400 1200" stroke="rgba(255,212,0,0.6)" stroke-width="3" filter="url(#glow)"/>
+  <path d="M400 760 L400 1200" stroke="rgba(255,247,196,0.8)" stroke-width="1.5"/>
+
+  <!-- dimension ticks -->
+  <g stroke="rgba(255,255,255,0.25)" stroke-width="1.5">
+    <path d="M360 1060 L440 1060 M360 1052 L360 1068 M440 1052 L440 1068"/>
+  </g>
+  <text x="400" y="1100" font-family="Inter, sans-serif" font-size="16" fill="rgba(255,255,255,0.4)" text-anchor="middle" letter-spacing="1">140</text>
+  <text x="60" y="660" font-family="Inter, sans-serif" font-size="16" fill="rgba(255,255,255,0.35)" letter-spacing="3">CIĘCIE — BLACHA</text>
+</svg>

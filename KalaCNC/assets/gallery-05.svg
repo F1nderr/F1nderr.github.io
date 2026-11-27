@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 L 0 60" fill="none" stroke="rgba(255,255,255,0.035)" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1f242c"/>
+      <stop offset="100%" stop-color="#0f1116"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="#060709"/>
+  <rect width="1200" height="800" fill="url(#grid)"/>
+
+  <!-- bracket / frame part -->
+  <g transform="translate(300 120)">
+    <path d="M0 0 L600 0 L600 600 L0 600 Z" fill="url(#metal)" stroke="#2a3038" stroke-width="2"/>
+    <path d="M0 0 L600 0 L600 600 L0 600 Z" fill="none" stroke="#FFD400" stroke-width="3" opacity="0.9"/>
+    <!-- inner cutout -->
+    <rect x="70" y="70" width="460" height="460" rx="18" fill="none" stroke="rgba(255,212,0,0.6)" stroke-width="2"/>
+    <!-- circular hole -->
+    <circle cx="300" cy="300" r="110" fill="#0c0e12" stroke="#2a3038" stroke-width="2"/>
+    <circle cx="300" cy="300" r="110" fill="none" stroke="#FFD400" stroke-width="2.5"/>
+    <!-- rivet / hole pattern -->
+    <g fill="rgba(255,212,0,0.75)">
+      <circle cx="70" cy="70" r="6"/>
+      <circle cx="530" cy="70" r="6"/>
+      <circle cx="70" cy="530" r="6"/>
+      <circle cx="530" cy="530" r="6"/>
+    </g>
+    <g fill="rgba(255,255,255,0.18)">
+      <circle cx="150" cy="150" r="4"/>
+      <circle cx="450" cy="150" r="4"/>
+      <circle cx="150" cy="450" r="4"/>
+      <circle cx="450" cy="450" r="4"/>
+    </g>
+    <!-- web cut lines -->
+    <g stroke="rgba(255,255,255,0.15)" stroke-width="1.5">
+      <path d="M300 80 L300 190 M300 410 L300 520 M80 300 L190 300 M410 300 L520 300"/>
+    </g>
+  </g>
+
+  <text x="300" y="780" font-family="Inter, sans-serif" font-size="16" fill="rgba(255,255,255,0.35)" letter-spacing="3">ELEMENT — BRACKET METALOWY</text>
+</svg>

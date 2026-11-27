@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 L 0 60" fill="none" stroke="rgba(255,255,255,0.035)" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1a1e24"/>
+      <stop offset="50%" stop-color="#2b313b"/>
+      <stop offset="100%" stop-color="#101318"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="#060709"/>
+  <rect width="1200" height="800" fill="url(#grid)"/>
+
+  <!-- I-beam front view -->
+  <g transform="translate(460 100)">
+    <path d="M0 0 L160 0 L160 120 L90 120 L90 680 L160 680 L160 800 L0 800 Z" fill="url(#metal)" stroke="#2a3038" stroke-width="2"/>
+    <path d="M0 0 L160 0 L160 120 L90 120 L90 680 L160 680 L160 800 L0 800 Z" fill="none" stroke="#FFD400" stroke-width="3" opacity="0.9"/>
+    <!-- flange lines -->
+    <g stroke="rgba(255,255,255,0.12)" stroke-width="1.5">
+      <path d="M0 40 L160 40 M0 75 L160 75 M0 725 L160 725 M0 760 L160 760"/>
+    </g>
+    <!-- web -->
+    <rect x="90" y="120" width="70" height="560" fill="rgba(0,0,0,0.25)"/>
+    <g stroke="rgba(255,255,255,0.08)" stroke-width="1">
+      <path d="M90 200 L160 200 M90 300 L160 300 M90 400 L160 400 M90 500 L160 500 M90 600 L160 600"/>
+    </g>
+  </g>
+
+  <!-- second beam, offset -->
+  <g transform="translate(120 160)" opacity="0.55">
+    <path d="M0 0 L140 0 L140 100 L80 100 L80 600 L140 600 L140 700 L0 700 Z" fill="url(#metal)" stroke="#2a3038" stroke-width="2"/>
+    <rect x="80" y="100" width="60" height="500" fill="rgba(0,0,0,0.3)"/>
+  </g>
+
+  <text x="1000" y="780" font-family="Inter, sans-serif" font-size="16" fill="rgba(255,255,255,0.35)" letter-spacing="3" text-anchor="end">PROFEKTA — STRUKTURA</text>
+</svg>

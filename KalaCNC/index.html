@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>document.documentElement.classList.add("js");</script>
+  <title>KalaCNC — Cięcie blach CNC | Realizacja projektów metalowych</title>
+  <meta name="description" content="KalaCNC — precyzjne cięcie blach CNC i realizacja projektów metalowych na zamówienie. Indywidualne podejście do każdego projektu. Daniec, ul. Utracka 4.">
+  <meta property="og:title" content="KalaCNC — Cięcie blach CNC">
+  <meta property="og:description" content="Precyzja cięcia. Perfekcja wykonania. Realizacja projektów metalowych na zamówienie.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/hero.svg">
+  <meta name="theme-color" content="#050505">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAWIGACJA ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo" aria-label="KalaCNC — strona główna">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="34" height="34" role="img" aria-hidden="true">
+            <rect width="64" height="64" fill="#FFD400"/>
+            <path d="M20 14 V50 M20 32 L36 16 M20 32 L36 48" stroke="#050505" stroke-width="7" stroke-linecap="square"/>
+          </svg>
+        </span>
+        <span class="logo-text">Kala<span>CNC</span></span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Menu główne">
+        <a href="#home" class="nav-link" data-section="home">Strona główna</a>
+        <a href="#about" class="nav-link" data-section="about">O firmie</a>
+        <a href="#services" class="nav-link" data-section="services">Usługi</a>
+        <a href="#gallery" class="nav-link" data-section="gallery">Nasze realizacje</a>
+        <a href="#why" class="nav-link" data-section="why">Dlaczego my?</a>
+        <a href="#contact" class="nav-link" data-section="contact">Kontakt</a>
+      </nav>
+
+      <a href="#contact" class="btn btn-primary nav-cta">Zapytaj o wycenę</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section id="home" class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="hero-kicker reveal">Cięcie blach CNC · Realizacja projektów metalowych</p>
+        <h1 class="hero-title reveal">Kala<span class="accent">CNC</span></h1>
+        <p class="hero-tagline reveal">Precyzja cięcia. Perfekcja wykonania.</p>
+        <p class="hero-desc reveal">
+          Cięcie blach CNC oraz realizacja projektów i elementów metalowych na zamówienie.
+          Indywidualne podejście do każdego projektu — od wyciągu po gotowy element.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#services" class="btn btn-primary">Poznaj nasze usługi</a>
+          <a href="#contact" class="btn btn-ghost">Skontaktuj się z nami</a>
+        </div>
+      </div>
+      <div class="hero-strip" aria-hidden="true">
+        <div class="hero-strip-track">
+          <span>Cięcie blach CNC</span><i></i><span>Realizacja projektów metalowych</span><i></i><span>Elementy na zamówienie</span><i></i><span>Precyzyjna obróbka komponentów</span><i></i><span>Daniec · ul. Utracka 4</span><i></i><span>Cięcie blach CNC</span><i></i><span>Realizacja projektów metalowych</span><i></i><span>Elementy na zamówienie</span><i></i><span>Precyzyjna obróbka komponentów</span><i></i><span>Daniec · ul. Utracka 4</span><i></i>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Przewiń do sekcji o firmie">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ===== O FIRMIE ===== -->
+    <section id="about" class="section about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">01 — O firmie</p>
+          <h2>Produkcja oparta na precyzji i doświadczeniu</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="reveal">
+              <strong>KalaCNC</strong> to przedsiębiorstwo skupione na precyzyjnym cięciu blach CNC
+              oraz realizacji projektów i elementów metalowych. Nasza oferta obejmuje wykonanie
+              elementów na zamówienie — zgodnie z projektami i wymaganiami Twojego klienta.
+            </p>
+            <p class="reveal">
+              Każdy projekt traktujemy indywidualnie: dbamy o jakość wykonania, dokładność
+              wymiarów i punktualną realizację zamówień. Wspólne doświadczenie w obróbce
+              metalu pozwala nam proponować rozwiązania technologiczne najlepiej odpowiadające
+              potrzebom danego zastosowania.
+            </p>
+            <ul class="about-principles reveal">
+              <li>
+                <span class="about-principle-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                </span>
+                Precyzja i dokładność wykonania
+              </li>
+              <li>
+                <span class="about-principle-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="16 8 12 12 9 16"/></svg>
+                </span>
+                Terminowość realizacji
+              </li>
+              <li>
+                <span class="about-principle-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M8 12l3 3 5-5"/></svg>
+                </span>
+                Indywidualne podejście do projektu
+              </li>
+              <li>
+                <span class="about-principle-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6M9 13h6"/></svg>
+                </span>
+                Dbałość o jakość na każdym etapie
+              </li>
+            </ul>
+          </div>
+
+          <aside class="about-card reveal">
+            <div class="about-card-top">
+              <div class="about-avatar" aria-hidden="true">
+                <svg viewBox="0 0 120 120" width="100%" height="100%">
+                  <polygon points="60,8 100,28 100,92 60,112 20,92 20,28" fill="none" stroke="#FFD400" stroke-width="3"/>
+                  <text x="60" y="78" font-family="Space Grotesk, sans-serif" font-size="40" font-weight="700" fill="#ffffff" text-anchor="middle">DK</text>
+                </svg>
+              </div>
+              <div class="about-person">
+                <p class="about-person-role">Prezes firmy</p>
+                <p class="about-person-name">David Kala</p>
+              </div>
+            </div>
+            <div class="about-card-body">
+              <p>
+                W KalaCNC koncentrujemy się na tym, co dla nas ważne: dokładnym cięciu blach CNC,
+                starannym wykonaniu elementów metalowych i elastycznej współpracy z klientem —
+                od pierwszego zapytania po dostawę gotowego produktu.
+              </p>
+              <div class="about-card-meta">
+                <div>
+                  <span class="about-card-meta-label">Siedzibą</span>
+                  <span class="about-card-meta-value">Daniec, ul. Utracka 4</span>
+                </div>
+                <div>
+                  <span class="about-card-meta-label">Prezes</span>
+                  <span class="about-card-meta-value">David Kala</span>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== USŁUGI ===== -->
+    <section id="services" class="section services">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">02 — Usługi</p>
+          <h2>Co wykonujemy</h2>
+          <p class="section-lead">
+            Pełna realizacja zadań w obróbce blach — od przygotowania elementów po wykonanie komponentów
+            zgodnie z projektem klienta.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal" style="--delay: 0ms">
+            <div class="service-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 12h18M12 3v18"/></svg>
+            </div>
+            <h3>Cięcie blach CNC</h3>
+            <p>
+              Precyzyjne cięcie blach w technologii CNC — dokładne kontury elementów
+              metalowych zgodne z dostarczoneym projektem.
+            </p>
+          </article>
+
+          <article class="service-card reveal" style="--delay: 120ms">
+            <div class="service-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l12-12 6 6-12 12h-6v-6z"/><path d="M14 5l5 5"/></svg>
+            </div>
+            <h3>Realizacja projektów metalowych</h3>
+            <p>
+              Kompleksowa realizacja projektów — przygotowywanie i wykonywanie elementów
+              metalowych pod klucz, zgodnie z dokumentacją klienta.
+            </p>
+          </article>
+
+          <article class="service-card reveal" style="--delay: 240ms">
+            <div class="service-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M2 12h20"/><circle cx="12" cy="12" r="4"/></svg>
+            </div>
+            <h3>Elementy na zamówienie</h3>
+            <p>
+              Wykonanie elementów blachowych na zamówienie — pojedynczych i seryjnych —
+              dostosowanych do specyfikacji danego projektu.
+            </p>
+          </article>
+
+          <article class="service-card reveal" style="--delay: 360ms">
+            <div class="service-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15V6a1 1 0 0 0-1-1H6a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h11"/><path d="M8 15l3 3 5-5"/><path d="M14 8h5M14 12h3"/></svg>
+            </div>
+            <h3>Obróbka komponentów</h3>
+            <p>
+              Precyzyjna obróbka i wykończenie komponentów — zgodnie z wymaganiami projektu,
+              z dbałością o jakość i powtarzalność wykonania.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== REALIZACJE ===== -->
+    <section id="gallery" class="section gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">03 — Nasze realizacje</p>
+          <h2>Galeria prac</h2>
+          <p class="section-lead">
+            Przykładowe elementy i projekty wykonane z blachy. Obrazu ilustracyjne —
+            prezentują charakter typowych realizacji.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item reveal" style="--delay: 0ms" tabindex="0">
+            <img src="assets/gallery-01.svg" alt="Wyciąg elementów wyciętych z blachy — kontury w żółtym akcencie" loading="lazy">
+            <figcaption>Wyciąg elementów</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" style="--delay: 120ms" tabindex="0">
+            <img src="assets/gallery-02.svg" alt="Cięcie blachy z iskrami przy punkcie cięcia" loading="lazy">
+            <figcaption>Proces cięcia</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" style="--delay: 240ms" tabindex="0">
+            <img src="assets/gallery-03.svg" alt="Blacha stalowa z przypiętymi narożnikami" loading="lazy">
+            <figcaption>Blacha stalowa</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" style="--delay: 0ms" tabindex="0">
+            <img src="assets/gallery-04.svg" alt="Stos blach metalowych z elementem wyciętym" loading="lazy">
+            <figcaption>Blachy na zamówienie</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" style="--delay: 120ms" tabindex="0">
+            <img src="assets/gallery-05.svg" alt="Element blachowy z wyciętym otworem" loading="lazy">
+            <figcaption>Element blachowy</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" style="--delay: 240ms" tabindex="0">
+            <img src="assets/gallery-06.svg" alt="Elementy konstrukcyjne z blachy" loading="lazy">
+            <figcaption>Elementy konstrukcyjne</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DLACZOWO MY? ===== -->
+    <section id="why" class="section why">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">04 — Dlaczego KalaCNC?</p>
+          <h2>Na co możesz się liczyć</h2>
+          <p class="section-lead">
+            Zespół KalaCNC podejmuje do pracy z takim samym zaangażowaniem każde zlecenie —
+            niezależnie od jego skali i złożoności.
+          </p>
+        </div>
+
+        <div class="why-list">
+          <article class="why-item reveal" style="--delay: 0ms">
+            <span class="why-number" aria-hidden="true">01</span>
+            <div class="why-body">
+              <h3>Precyzja wykonania</h3>
+              <p>Dokładne kontury i wymiary elementów — zgodne z projektem klienta.</p>
+            </div>
+          </article>
+          <article class="why-item reveal" style="--delay: 100ms">
+            <span class="why-number" aria-hidden="true">02</span>
+            <div class="why-body">
+              <h3>Nowoczesne podejście do technologii</h3>
+              <p>Wykorzystanie nowoczesnych procesów obróbki blach CNC.</p>
+            </div>
+          </article>
+          <article class="why-item reveal" style="--delay: 200ms">
+            <span class="why-number" aria-hidden="true">03</span>
+            <div class="why-body">
+              <h3>Indywidualne podejście do klienta</h3>
+              <p>Projekt i zakres wykonania dostosowane do konkretnych potrzeb.</p>
+            </div>
+          </article>
+          <article class="why-item reveal" style="--delay: 300ms">
+            <span class="why-number" aria-hidden="true">04</span>
+            <div class="why-body">
+              <h3>Dbałość o jakość</h3>
+              <p>Kontrola wykonania na każdym etapie realizacji zlecenia.</p>
+            </div>
+          </article>
+          <article class="why-item reveal" style="--delay: 400ms">
+            <span class="why-number" aria-hidden="true">05</span>
+            <div class="why-body">
+              <h3>Realizacja zgodnie z wymaganiami klienta</h3>
+              <p>Elementy wykończone zgodnie z dokumentacją i specyfikacją.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== KONTAKT ===== -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">05 — Kontakt</p>
+          <h2>Zapytaj o wycenę</h2>
+          <p class="section-lead">
+            Wypełnij formularz lub zadzwoń — chętnie omówimy Twój projekt i przedstawiemy
+            wycenę realizacji.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-card">
+              <div class="contact-row">
+                <span class="contact-row-label">Adres</span>
+                <span class="contact-row-value">Daniec, ul. Utracka 4</span>
+              </div>
+              <div class="contact-row">
+                <span class="contact-row-label">Prezes</span>
+                <span class="contact-row-value">David Kala</span>
+              </div>
+              <div class="contact-row">
+                <span class="contact-row-label">Telefon</span>
+                <span class="contact-row-value placeholder">—</span>
+              </div>
+              <div class="contact-row">
+                <span class="contact-row-label">E-mail</span>
+                <span class="contact-row-value placeholder">—</span>
+              </div>
+            </div>
+
+            <iframe class="contact-map"
+              src="https://www.google.com/maps?q=Daniec,+ul.+Utracka+4,+Polska&zoom=15&output=embed"
+              title="Mapa: Daniec, ul. Utracka 4"
+              loading="lazy" referrerpolicy="no-referrer"></iframe>
+            <p class="contact-map-note">Lokalizacja: Daniec, ul. Utracka 4</p>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="cf-name">Imię i nazwisko <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="cf-name" name="name" placeholder="Twoje imię i nazwisko" autocomplete="name" required>
+              <p class="form-error" aria-live="polite"></p>
+            </div>
+            <div class="form-group">
+              <label for="cf-email">Adres e-mail <span class="req" aria-hidden="true">*</span></label>
+              <input type="email" id="cf-email" name="email" placeholder="np. imie@adres.pl" autocomplete="email" required>
+              <p class="form-error" aria-live="polite"></p>
+            </div>
+            <div class="form-group">
+              <label for="cf-subject">Temat <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="cf-subject" name="subject" placeholder="np. Wycena cięcia blach" required>
+              <p class="form-error" aria-live="polite"></p>
+            </div>
+            <div class="form-group">
+              <label for="cf-message">Wiadomość <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="cf-message" name="message" placeholder="Opisz swój projekt lub zapytanie" required></textarea>
+              <p class="form-error" aria-live="polite"></p>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Wyślij zapytanie</button>
+            <p class="form-note" id="form-note" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== STOPKA ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo logo-footer">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="30" height="30" role="img" aria-hidden="true">
+              <rect width="64" height="64" fill="#FFD400"/>
+              <path d="M20 14 V50 M20 32 L36 16 M20 32 L36 48" stroke="#050505" stroke-width="7" stroke-linecap="square"/>
+            </svg>
+          </span>
+          <span class="logo-text">Kala<span>CNC</span></span>
+        </a>
+        <p>Precyzja cięcia. Perfekcja wykonania.<br>
+           Cięcie blach CNC · Realizacja projektów metalowych.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Nawigacja w stopce">
+        <a href="#home">Strona główna</a>
+        <a href="#about">O firmie</a>
+        <a href="#services">Usługi</a>
+        <a href="#gallery">Nasze realizacje</a>
+        <a href="#why">Dlaczego my?</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+      <div class="footer-contact">
+        <p><strong>Adres:</strong> Daniec, ul. Utracka 4</p>
+        <p><strong>Prezes:</strong> David Kala</p>
+        <p><strong>Telefon:</strong> —</p>
+        <p><strong>E-mail:</strong> —</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 KalaCNC. Wszelkie prawa zastrzeżone.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <button class="lightbox-close" id="lightbox-close" aria-label="Zamknij podgląd">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Poprzednie zdjęcie">&larr;</button>
+    <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Następne zdjęcie">&rarr;</button>
+    <img id="lightbox-img" src="" alt="">
+    <p class="lightbox-title" id="lightbox-title"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

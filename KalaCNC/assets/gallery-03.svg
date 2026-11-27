@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#232933"/>
+      <stop offset="55%" stop-color="#15181e"/>
+      <stop offset="100%" stop-color="#0d0f13"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.10)"/>
+      <stop offset="45%" stop-color="rgba(255,255,255,0)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0.25)"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="#060709"/>
+
+  <!-- full-bleed brushed plate -->
+  <rect width="1200" height="800" fill="url(#metal)"/>
+  <rect width="1200" height="800" fill="url(#sheen)"/>
+
+  <!-- brushed lines -->
+  <g stroke="rgba(255,255,255,0.04)" stroke-width="1">
+    <path d="M0 100 H1200 M0 170 H1200 M0 240 H1200 M0 310 H1200 M0 380 H1200 M0 450 H1200 M0 520 H1200 M0 590 H1200 M0 660 H1200 M0 730 H1200"/>
+  </g>
+
+  <!-- chamfered corner accent (top-left) -->
+  <path d="M0 150 L150 0 L1200 0 L1200 150" fill="none" stroke="#FFD400" stroke-width="3" opacity="0.9"/>
+  <path d="M0 120 L120 0 L1200 0 L1200 120" fill="none" stroke="#FFD400" stroke-width="1.5" opacity="0.35"/>
+
+  <!-- registration marks -->
+  <g stroke="#FFD400" stroke-width="2" opacity="0.8" fill="none">
+    <circle cx="600" cy="400" r="26"/>
+    <path d="M600 368 L600 432 M568 400 L632 400"/>
+  </g>
+  <g stroke="rgba(255,255,255,0.3)" stroke-width="1.5" fill="none">
+    <path d="M100 100 L100 140 M80 120 L120 120"/>
+    <path d="M1100 100 L1100 140 M1080 120 L1120 120"/>
+    <path d="M100 660 L100 700 M80 680 L120 680"/>
+    <path d="M1100 660 L1100 700 M1080 680 L1120 680"/>
+  </g>
+
+  <text x="1040" y="760" font-family="Inter, sans-serif" font-size="18" fill="rgba(255,255,255,0.3)" letter-spacing="3" text-anchor="end">BLACHA STALOWA — WYKOANIE</text>
+</svg>

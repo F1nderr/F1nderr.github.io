@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1200" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 L 0 60" fill="none" stroke="rgba(255,255,255,0.035)" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="p1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a313b"/>
+      <stop offset="100%" stop-color="#13161c"/>
+    </linearGradient>
+    <linearGradient id="p2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1f242c"/>
+      <stop offset="100%" stop-color="#0f1116"/>
+    </linearGradient>
+    <linearGradient id="p3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#171a20"/>
+      <stop offset="100%" stop-color="#0b0d11"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="1200" fill="#060709"/>
+  <rect width="1000" height="1200" fill="url(#grid)"/>
+
+  <!-- shadow -->
+  <ellipse cx="500" cy="990" rx="330" ry="46" fill="rgba(0,0,0,0.55)"/>
+
+  <!-- stacked plates (isometric) -->
+  <g>
+    <!-- bottom plate -->
+    <g transform="translate(170 470)">
+      <rect width="660" height="70" fill="url(#p3)" stroke="#1e2228" stroke-width="2"/>
+      <path d="M0 70 L165 35 L660 35 L660 70 Z" fill="#0b0d11"/>
+    </g>
+    <!-- middle plate -->
+    <g transform="translate(170 370)">
+      <rect width="660" height="70" fill="url(#p2)" stroke="#232830" stroke-width="2"/>
+      <path d="M0 70 L165 35 L660 35 L660 70 Z" fill="#101216"/>
+    </g>
+    <!-- top plate with yellow edge -->
+    <g transform="translate(170 270)">
+      <rect width="660" height="70" fill="url(#p1)" stroke="#2a3038" stroke-width="2"/>
+      <path d="M0 70 L165 35 L660 35 L660 70 Z" fill="#15181e"/>
+      <path d="M0 0 L165 35 L660 35 L660 0" fill="none" stroke="#FFD400" stroke-width="3"/>
+      <path d="M20 20 L185 55 L640 55 L640 20" fill="none" stroke="rgba(255,212,0,0.4)" stroke-width="1.5"/>
+    </g>
+  </g>
+
+  <!-- cut contour on top plate -->
+  <g transform="translate(170 270)" fill="none" stroke="rgba(255,212,0,0.55)" stroke-width="2">
+    <rect x="120" y="12" width="240" height="46" rx="10"/>
+    <circle cx="520" cy="35" r="34"/>
+  </g>
+
+  <!-- dimension -->
+  <g stroke="rgba(255,255,255,0.3)" stroke-width="1.5" fill="none">
+    <path d="M170 250 L830 250 M170 242 L170 258 M830 242 L830 258"/>
+  </g>
+  <text x="500" y="238" font-family="Inter, sans-serif" font-size="16" fill="rgba(255,255,255,0.4)" text-anchor="middle" letter-spacing="1">660</text>
+  <text x="830" y="1100" font-family="Inter, sans-serif" font-size="16" fill="rgba(255,255,255,0.35)" letter-spacing="3" text-anchor="end">ZASTAWKA — BLACHA</text>
+</svg>
